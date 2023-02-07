@@ -34,16 +34,20 @@ extern "C" {
 
 extern TIM_HandleTypeDef htim2;
 
+extern TIM_HandleTypeDef htim6;
+
 /* USER CODE BEGIN Private defines */
 
 /* USER CODE END Private defines */
 
 void MX_TIM2_Init(void);
+void MX_TIM6_Init(uint16_t prescaler, uint16_t period);
 
 void HAL_TIM_MspPostInit(TIM_HandleTypeDef *htim);
 
 /* USER CODE BEGIN Prototypes */
-
+void User_Tim6_Freq(uint32_t _freq);
+void Set_DAC_Freq(uint32_t f_dac);
 /* USER CODE END Prototypes */
 
 #ifdef __cplusplus
